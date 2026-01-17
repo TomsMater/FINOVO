@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>User - Dashboard</title>
+  </head>
+  <style>
+    table{
+      background: var(--snd-bg);
+      padding: 1.5rem ;
+      border-radius: 1rem;
+    }
+    
+    
+  </style>
+  <body>
+    <div class="loader-body">
+<div class="loader">
+  <div class="box1"></div>
+  <div class="box2"></div>
+  <div class="box3"></div>
+</div>
+</div>
+    <header>
+          <div class="logo"><span>Finovo</span>
+          </div>
+        <div class="menu">
+          <a href="/dashboard">Dashboard</a>
+          <a href="/dev">Contact</a>
+          <a href="/addrec">Add</a>
+        </div>
+    </header>
+    <main style="align-items:flex-start; gap:10px;color: white;" >
+     <div class="container">
+         <h2>All Expense Records</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Serial No.</th>
+                <th>Item Name</th>
+                <th>Quantity</th>
+                <th>Total Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for record in records %}
+            <tr>
+                <td>{{ record.serialnumber }}</td>
+                <td>{{ record.itemspenton }}</td>
+                <td>{{ record.quantity }}</td>
+                <td>{{ record.totalamount }}</td>
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="4">No records found.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+     </div>
+    </main>
+  </body>
+</html>

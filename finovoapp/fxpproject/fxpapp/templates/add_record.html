@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>Finovo - Signup</title>
+  </head>
+  <body>
+    <div class="loader-body">
+<div class="loader">
+  <div class="box1"></div>
+  <div class="box2"></div>
+  <div class="box3"></div>
+</div>
+</div>
+    <header>
+          <div class="logo"><span>Finovo</span>
+          </div>
+        <div class="menu">
+          <a href="/">Login</a>
+          <a href="/dev">Developers</a>
+        </div>
+    </header>
+    <main>
+<form class="main-form" method="post">
+  {% csrf_token %}
+  <div class="form-title">Add Record</div>
+  <div class="form-body">
+    <div class="input-group">
+      <div class="input-wrapper">
+        <svg fill="none" viewBox="0 0 24 24" class="input-icon">
+          <circle
+            stroke-width="1.5"
+            stroke="currentColor"
+            r="4"
+            cy="8"
+            cx="12"
+          ></circle>
+          <path
+            stroke-linecap="round"
+            stroke-width="1.5"
+            stroke="currentColor"
+            d="M5 20C5 17.2386 8.13401 15 12 15C15.866 15 19 17.2386 19 20"
+          ></path>
+        </svg>
+        <input
+          placeholder="Serial Number"
+          class="form-input"
+           type="number" 
+           name="serialnumber" 
+           required id="id_serialnumber">
+        />
+      </div>
+    </div>
+    <div class="input-group">
+      <div class="input-wrapper">
+        <svg fill="none" viewBox="0 0 24 24" class="input-icon">
+          <circle
+            stroke-width="1.5"
+            stroke="currentColor"
+            r="4"
+            cy="8"
+            cx="12"
+          ></circle>
+          <path
+            stroke-linecap="round"
+            stroke-width="1.5"
+            stroke="currentColor"
+            d="M5 20C5 17.2386 8.13401 15 12 15C15.866 15 19 17.2386 19 20"
+          ></path>
+        </svg>
+        <input
+          placeholder="Items Spent On"
+          class="form-input"
+          type="text" name="itemspenton" maxlength="20" required id="id_itemspenton"
+        />
+      </div>
+    </div>
+    <div class="input-group">
+      <div class="input-wrapper">
+        <svg fill="none" viewBox="0 0 24 24" class="input-icon">
+          <circle
+            stroke-width="1.5"
+            stroke="currentColor"
+            r="4"
+            cy="8"
+            cx="12"
+          ></circle>
+          <path
+            stroke-linecap="round"
+            stroke-width="1.5"
+            stroke="currentColor"
+            d="M5 20C5 17.2386 8.13401 15 12 15C15.866 15 19 17.2386 19 20"
+          ></path>
+        </svg>
+        <input
+          placeholder="Quantity"
+          class="form-input"
+          type="number" name="quantity" value="1" required id="id_quantity">
+        />
+      </div>
+    </div>
+    <div class="input-group">
+      <div class="input-wrapper">
+        <svg fill="none" viewBox="0 0 24 24" class="input-icon">
+          <circle
+            stroke-width="1.5"
+            stroke="currentColor"
+            r="4"
+            cy="8"
+            cx="12"
+          ></circle>
+          <path
+            stroke-linecap="round"
+            stroke-width="1.5"
+            stroke="currentColor"
+            d="M5 20C5 17.2386 8.13401 15 12 15C15.866 15 19 17.2386 19 20"
+          ></path>
+        </svg>
+        <input
+          placeholder="Total Amount"
+          class="form-input"
+          type="number" name="totalamount" required id="id_totalamount"
+        />
+      </div>
+    </div>
+    
+  </div>
+
+  <button class="submit-button" type="submit">
+    <span class="button-text">Save</span>
+    <div class="button-glow"></div>
+  </button>
+
+</form>
+
+    </main>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <style>
+        .home-logo span {
+            font-size: 10rem;
+            color: white;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        .home-logo {
+            color: var(--pri-sty);
+            font-size: 10rem;
+            font-weight: bold;
+            animation: 3s fadein;
+        }
+        .home {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .home-btns{
+            display: flex;
+            gap: 10px;
+        }
+        .home-btn {
+            border-radius: 1rem;
+            color: white;
+            text-decoration: none;
+            padding: .8rem 3rem;
+            background: var(--pri-sty);
+            transition: all 0.3s;
+        }
+        .home-btn:hover{
+            background: #000000;
+            border: solid var(--pri-sty);
+        }
+    </style>
+</head>
+<body>
+    <div class="home">
+        <div class="home-logo">Fi<span>novo</span></div>
+        <div class="home-btns">
+            <a class="home-btn" href="/login">Login</a>
+            <a class="home-btn" href="/signup">SignUp</a>
+        </div>
+    </div>
+</body>
+</html>
